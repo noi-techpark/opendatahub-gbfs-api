@@ -1,0 +1,6 @@
+apiVersion: v2
+name: gbfs-api
+description: Helm chart for the Open Data Hub GBFS API
+type: application
+version: 1.0.0
+appVersion: "latest"

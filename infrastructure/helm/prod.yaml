@@ -1,0 +1,7 @@
+ingress:
+  hosts:
+    - gbfs.api.opendatahub.com
+
+env:
+  API_BASE_URL: https://gbfs.api.opendatahub.com
+  LOG_LEVEL: info
